@@ -3,6 +3,7 @@
 import { useParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
 import { getReviews } from "@/lib/api";
+import Image from "next/image";
 import styles from "./Reviews.module.css";
 
 export default function Reviews() {
@@ -40,7 +41,7 @@ export default function Reviews() {
 
                 <div className={styles.rating}>
                   {Array.from({ length: 5 }, (_, index) => (
-                    <img
+                    <Image
                       key={index}
                       src={
                         index < review.reviewer_rating
@@ -48,6 +49,8 @@ export default function Reviews() {
                           : "/icons/greyStar.svg"
                       }
                       alt=""
+                      width={16}
+                      height={16}
                     />
                   ))}
                 </div>

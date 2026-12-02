@@ -6,7 +6,6 @@ import styles from "./Header.module.css";
 
 export const Header = () => {
   const pathname = usePathname();
-  const isCatalog = pathname === "/catalog";
   return (
     <header className={styles.navbar}>
       <div className={styles.navbar_container}>

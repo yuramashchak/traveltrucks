@@ -1,4 +1,5 @@
 import styles from "./EmptyState.module.css";
+import Image from "next/image";
 
 interface EmptyStateProps {
   onClear: () => void;
@@ -7,10 +8,12 @@ interface EmptyStateProps {
 export default function EmptyState({ onClear }: EmptyStateProps) {
   return (
     <div className={styles.emptyState}>
-      <img
+      <Image
         className={styles.illustration}
         src="/images/notFound.png"
         alt="No campers found"
+        width={488}
+        height={463}
       />
 
       <div className={styles.content}>
@@ -28,7 +31,7 @@ export default function EmptyState({ onClear }: EmptyStateProps) {
             className={styles.clearButton}
             onClick={onClear}
           >
-            <img src="/icons/clear.svg" alt="" width={24} height={24} />
+            <Image src="/icons/clear.svg" alt="" width={24} height={24} />
             Clear filters
           </button>
 

@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import styles from "./Filters.module.css";
+import Image from "next/image";
 
 import { getCampersFilters } from "@/lib/api";
 import type { Filters as FiltersType } from "@/types/filters";
@@ -66,7 +67,7 @@ export const Filters = ({ onSearch }: FiltersProps) => {
         <h2>Location</h2>
 
         <div className={styles.cityInputWrapper}>
-          <img src="/icons/map.svg" alt="" width={20} height={20} />
+          <Image src="/icons/map.svg" alt="" width={20} height={20} />
 
           <input
             className={styles.cityName}
@@ -164,7 +165,7 @@ export const Filters = ({ onSearch }: FiltersProps) => {
             className={styles.clearButton}
             onClick={handleClear}
           >
-            <img src="/icons/clear.svg" alt="" width={24} height={24} />
+            <Image src="/icons/clear.svg" alt="" width={24} height={24} />
             Clear filters
           </button>
         </div>

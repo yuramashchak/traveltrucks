@@ -10,6 +10,7 @@ import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { FreeMode, Navigation, Thumbs } from "swiper/modules";
 import type { Swiper as SwiperType } from "swiper";
+import Image from "next/image";
 
 import "swiper/css";
 import "swiper/css/free-mode";
@@ -28,8 +29,6 @@ export default function CamperDetails() {
   if (error) return <p>Failed to load camper.</p>;
 
   const gallery = [...(data.gallery ?? [])].sort((a, b) => a.order - b.order);
-
-  const mainImage = gallery[0]?.original || data.coverImage;
 
   const location = data.location.split(", ").reverse().join(", ");
 
@@ -55,10 +54,13 @@ export default function CamperDetails() {
             >
               {gallery.map((image) => (
                 <SwiperSlide key={image.id}>
-                  <img
+                  <Image
                     className={styles.mainImage}
                     src={image.original}
                     alt={data.name}
+                    width={638}
+                    height={505}
+                    priority
                   />
                 </SwiperSlide>
               ))}
@@ -75,10 +77,12 @@ export default function CamperDetails() {
             >
               {gallery.map((image) => (
                 <SwiperSlide key={image.id}>
-                  <img
+                  <Image
                     className={styles.thumbnail}
                     src={image.thumb}
                     alt={data.name}
+                    width={136}
+                    height={144}
                   />
                 </SwiperSlide>
               ))}
@@ -91,11 +95,11 @@ export default function CamperDetails() {
 
               <div className={styles.meta}>
                 <span>
-                  <img src="/icons/yellowStar.svg" alt="" />
+                  <Image src="/icons/yellowStar.svg" alt="" width={16} height={16} />
                   {data.rating} ({data.totalReviews} Reviews)
                 </span>
                 <span>
-                  <img src="/icons/map.svg" alt="" />
+                 <Image src="/icons/map.svg" alt="" width={16} height={16} />
                   {location}
                 </span>
               </div>
