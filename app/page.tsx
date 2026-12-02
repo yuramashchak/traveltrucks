@@ -8,7 +8,7 @@ export default function Home() {
       
       <div className={styles.image_container}>
         <Image
-          src="/camper_main.jpg"
+          src="/images/camper_main.jpg"
           alt="Camper van"
           width={1788}
           height={864}
