@@ -1,0 +1,59 @@
+.travel_name {
+  color: #101828;
+}
+
+.trucks_name {
+  color: #475467;
+}
+
+.navbar {
+  width: 100%;
+  height: 72px;
+  background-color: #f7f7f7;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar_container {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 64px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+
+.navbar_container h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0 0 0 clamp(450px, 31.25vw, 700px);
+  padding: 0;
+}
+
+.nav_link {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  color: #101828;
+}
+
+.active {
+  color: #829b91;
+}
+
+

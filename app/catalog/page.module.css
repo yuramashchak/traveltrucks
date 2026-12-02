@@ -1,0 +1,36 @@
+.catalogLayout {
+  display: flex;
+  align-items: flex-start;
+  gap: 65px;
+   padding: 0 63px 52px 0;
+}
+
+.campersList {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+  min-width: 0;
+  margin-top: 48px;
+}
+
+.loadMoreButton {
+  width: 145px;
+  height: 56px;
+  padding: 16px 32px;
+  border: 1px solid #DADDE1;
+  border-radius: 200px;
+  background: transparent;
+  color: #101828;
+  cursor: pointer;
+}
+
+.loadMoreButton:hover {
+  border-color: #6D7B75;
+}
+
+.loadMoreWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
