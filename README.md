@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TravelTrucks
 
-## Getting Started
+TravelTrucks is a web application for finding and renting campers. Users can browse available campers, filter them by different criteria, view detailed information, read reviews, and submit booking requests.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Browse available campers.
+- Filter campers by location, vehicle form, engine type, and transmission.
+- Load more campers with pagination.
+- View detailed camper information.
+- Browse camper image galleries.
+- Read customer reviews and ratings.
+- Submit booking requests with form validation.
+- Responsive layout and user-friendly interface.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- React
+- TypeScript
+- CSS Modules
+- TanStack Query
+- Formik
+- Yup
+- Swiper
+- React Hot Toast
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Installation
 
-## Learn More
+1. Clone the repository:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   git clone https://github.com/yuramashchak/traveltrucks.git
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Navigate to the project directory:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   cd traveltrucks
+   ```
 
-## Deploy on Vercel
+3. Install dependencies:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open http://localhost:3000 in your browser.
+
+## Usage
+
+- Open the home page and click **View Now** to browse campers.
+- Use filters to find campers that match your preferences.
+- Click **Load More** to see additional campers.
+- Click **Show more** to view camper details.
+- Browse the gallery and reviews.
+- Fill in the booking form to send a booking request.
+
+## Backend
+
+The application uses the TravelTrucks API:
+
+https://campers-api.goit.study/docs
+
+## Deployment
+
+Live application: https://traveltrucks-gamma.vercel.app
+
+## Author
+
+GitHub: https://github.com/yuramashchak
