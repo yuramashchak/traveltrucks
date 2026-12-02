@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header/Header";
 import Providers from "./Providers";
 import { Suspense } from "react";
+import { Toaster } from "react-hot-toast";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -19,6 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={inter.variable}>
       <body>
         <Providers>
+          <Toaster position="top-right" />
           <Suspense fallback={null}>
             <Header />
           </Suspense>

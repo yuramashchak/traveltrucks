@@ -1,1 +1,5 @@
-export default function Loading() { return null; }
+import Loader from "@/components/Loader/Loader";
+
+export default function Loading() {
+  return <Loader />;
+}

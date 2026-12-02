@@ -6,6 +6,11 @@ export interface Pagination extends Partial<Filters> {
   perPage?: number;
 }
 
+export interface BookingRequest {
+  name: string;
+  email: string;
+}
+
 export async function getCampers(
   pagination: Pagination,
 ): Promise<CamperResponse> {
@@ -70,4 +75,26 @@ export async function getReviews(id: string): Promise<Review[]> {
   const data: Review[] = await response.json();
 
   return data;
+}
+
+export async function createBooking(
+  camperId: string,
+  booking: BookingRequest,
+) {
+  const response = await fetch(
+    `https://campers-api.goit.study/campers/${camperId}/booking-requests`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(booking),
+    },
+  );
+
+  if (!response.ok) {
+    throw new Error("Не вдалося відправити заявку на бронювання");
+  }
+
+  return response.json();
 }

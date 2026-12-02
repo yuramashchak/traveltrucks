@@ -5,7 +5,7 @@
   width: 100%;
   max-width: 1312px;
   margin: 0 auto;
-  padding: 88px 0;
+  padding: 64px 0 88px;
   color: #101828;
 }
 
@@ -25,9 +25,9 @@
 }
 
 .thumbnails {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 32px;
+  width: 638px;
+  height: 144px;
+  overflow: hidden;
 }
 
 .thumbnail {
@@ -36,9 +36,10 @@
   height: 144px;
   object-fit: cover;
   border-radius: 16px;
+  box-sizing: border-box;
 }
 
-.thumbnail:first-child {
+.thumbnails :global(.swiper-slide-thumb-active) .thumbnail {
   border: 3px solid #829b91;
 }
 
@@ -186,4 +187,16 @@
   max-width: 1312px;
   margin: 0 auto;
   padding-bottom: 64px;
+}
+
+.mainSwiper {
+  width: 638px;
+  height: 505px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.page {
+  min-height: 1622px;
+  box-sizing: border-box;
 }
